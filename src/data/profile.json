@@ -197,7 +197,7 @@
   "projects": [
     {
       "title": "Gamified calisthenics workout app",
-      "line": "Offline-capable PWA, built entirely with Claude Code",
+      "line": "Offline-capable PWA, built entirely with Claude Code. Unit-tested with CI on every push, and all data stays on the device",
       "label": "GitHub",
       "href": "https://github.com/EdinGuso/calisthenics-workouts"
     },
