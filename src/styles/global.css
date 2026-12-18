@@ -32,7 +32,7 @@ body {
   transition: none !important;
 }
 p { text-wrap: pretty; }
-a { color: var(--fg); text-decoration-color: var(--line); text-underline-offset: 4px; }
+a { color: var(--fg); text-decoration-color: var(--muted); text-underline-offset: 4px; }
 a:hover { color: var(--accent); text-decoration-color: var(--accent); }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 .mono { font-family: var(--mono); }
